@@ -1,0 +1,1 @@
+For documentation visit https://docs.oxid-projects.com/oxid-rest-api/
